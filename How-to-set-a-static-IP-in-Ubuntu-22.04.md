@@ -16,3 +16,5 @@ nameservers:
 routes:
     - to: default
       via: {gateway}
+```
+3. Reboot
