@@ -1,4 +1,3 @@
-# How to set a static IP in Ubuntu 22.04
 ## Prerequisites
 - Be on Ubuntu 22.04
 - Know what the subnet gateway is
