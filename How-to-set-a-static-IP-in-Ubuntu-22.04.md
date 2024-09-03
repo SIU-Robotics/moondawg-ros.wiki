@@ -1,5 +1,5 @@
 ## Prerequisites
-- Be on Ubuntu 22.04
+- Be on Ubuntu 22.04 server
 - Know what the subnet gateway is
 - Know what the subnet mask is
 - Know what IP is available for the taking
