@@ -9,10 +9,11 @@
 1. Using `nano`, edit the file in the directory /etc/netplan/ which looks like it could be the interface. For example:
 `nano /etc/netplan/00-installer-config.yaml`
 2. Edit the interface corresponding with the one listed in `ifconfig` to use the following values
-```addresses:
-\t- {ip}/{mask (probably /24 or /25)}
+```
+addresses:
+    - {ip}/{mask (probably /24 or /25)}
 nameservers:
-\taddresses: [1.1.1.1]
+    addresses: [1.1.1.1]
 routes:
-\t- to: default
-\tvia: {gateway}
+    - to: default
+      via: {gateway}
