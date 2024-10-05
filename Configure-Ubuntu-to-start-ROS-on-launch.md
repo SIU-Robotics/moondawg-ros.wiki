@@ -6,8 +6,7 @@
 #!/bin/bash
 
 source /opt/ros/humble/setup.bash
-cd ~/moondawg-ros
-source install/setup.bash
+source ~/moondawg-ros/install/setup.bash
 gnome-terminal -- bash -c "ros2 launch moondawg moondawg.launch.py; exec bash"
 ```
 
