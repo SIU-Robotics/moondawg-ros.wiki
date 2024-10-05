@@ -1,6 +1,6 @@
 1. Make the script
-2. In terminal, type `touch run_moondawg.sh`
-3. Then, type `nano run_moondawg.sh`
+2. In terminal, type `touch ~/run_moondawg.sh`
+3. Then, type `nano ~/run_moondawg.sh`
 4. Paste in the following code and then save
 ```
 #!/bin/bash
