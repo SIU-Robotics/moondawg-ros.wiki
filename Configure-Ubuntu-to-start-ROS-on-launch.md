@@ -7,7 +7,6 @@ Paste in the following code and then save
 
 `source /opt/ros/humble/setup.bash`
 `cd /home/robotics/moondawg-ros`
-`colcon build`
 `source install/setup.bash`
 `gnome-terminal -- bash -c "ros2 launch moondawg moondawg.launch.py; exec bash"`
 
