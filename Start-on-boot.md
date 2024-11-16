@@ -1,4 +1,9 @@
-## This is a guide to setting up auto-start on boot for the robot (or anything else)
+# This is a guide to setting up auto-start on boot for the robot (or anything else)
+
+## Prerequisites
+- ROS2 Humble must be installed
+- The user must be named nasa (change if needed)
+- The repository is cloned into ~/moondawg-ros
 
 ## Steps
 1. Create a script in the fodler  directory called `run_moondawg.sh`
