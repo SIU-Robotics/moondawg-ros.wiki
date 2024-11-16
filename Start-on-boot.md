@@ -6,8 +6,7 @@
 #!/bin/bash
 
 source /opt/ros/humble/setup.bash
-cd /home/nasa/moondawg-ros
-source install/setup.bash
+source /home/nasa/moondawg-ros/install/setup.bash
 ros2 launch moondawg moondawg.launch.py
 ```
 2. Make the script executable
